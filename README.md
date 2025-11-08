@@ -28,3 +28,11 @@ Live Demo: [https://prasadlakhara.github.io/portfolio-template/](https://prasadl
 ---
 
 Enjoy showcasing your personalized portfolio!
+
+
+
+# Install http-server globally
+npm install -g http-server
+
+# Run the server
+http-server -p 8000

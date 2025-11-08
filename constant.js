@@ -49,7 +49,7 @@ export const summaryData = [
     tiitleWord: "About me",
   },
   {
-    innterText: `<div class="typewriter"><p>Rajkumar Rao</p></div>`,
+    innterText: `<div class="typewriter"><p>O Dada Khalandar</p></div>`,
     paragraphLines: `I am a passionate Software Developer with a strong foundation in software engineering.
      Skilled in Java, C+ +, JavaScript, TypeScript, and frameworks like Vue.js, 
      React, and Node.js, I excel at solving complex problems and building scalable solutions.
@@ -57,7 +57,7 @@ export const summaryData = [
       PostgreSQL, and MongoDB. Additionally, I am proficient in version control (Git), cloud platforms (AWS),
        and containerization (Docker). Driven by curiosity and a commitment to quality.s `,
     subtitleWord: "Software developer",
-    tiitleWord: "Rajkumar Rao",
+    tiitleWord: "O Dada Khalandar",
   }
 ];
 export const skillsData = {
